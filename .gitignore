@@ -4,5 +4,6 @@ __pycache__/
 *.csv
 *.json
 !Day02_Maps_Lead_Scraper/leads_sample.csv
+!Day11_WebPeek_Chrome_Extension/manifest.json
 .DS_Store
 Thumbs.db
