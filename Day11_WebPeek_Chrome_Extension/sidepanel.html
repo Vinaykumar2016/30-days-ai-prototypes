@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebPeek</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <span class="brand-name">WebPeek</span>
+    </div>
+    <span class="domain-chip" id="domainChip">Ready</span>
+  </header>
+
+  <main class="container">
+    <button class="btn-generate" id="analyzeBtn">
+      ⚡ Analyze Page & Generate Prompt
+    </button>
+
+    <div class="error-box" id="errorBox" hidden></div>
+
+    <!-- Compact Visual Strip (Shown after scan) -->
+    <div class="summary-strip" id="summaryStrip" hidden>
+      <div class="dots-row" id="dotsRow"></div>
+      <span class="meta-text" id="metaText"></span>
+    </div>
+
+    <!-- Main Complete Antigravity Prompt Card -->
+    <section class="prompt-card">
+      <div class="prompt-top">
+        <span class="prompt-label">Complete Antigravity Prompt</span>
+        <span class="theme-tag" id="themeTag" hidden>Light</span>
+      </div>
+      <textarea
+        id="promptOutput"
+        class="prompt-textarea"
+        readonly
+        placeholder="Open any website and click 'Analyze Page & Generate Prompt' above to turn the entire page design, layout, fonts, colors, and sections into a ready-to-paste Antigravity prompt."
+      ></textarea>
+      <button class="btn-copy" id="copyBtn" disabled>
+        Copy Complete Prompt
+      </button>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" hidden>Copied to clipboard</div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
